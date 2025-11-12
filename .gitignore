@@ -1,0 +1,87 @@
+## ==============================
+## .NET 8 / Console App
+## Visual Studio 2022
+## ==============================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+artifacts/
+*.dll
+*.exe
+*.pdb
+
+# Logs
+[Ll]og/
+[Ll]ogs/
+*.log
+*.csv
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/*.props
+!**/packages/build/*.targets
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+
+# MSTest / NUnit / xUnit test results
+[Tt]est[Rr]esult*/
+*.trx
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+[Bb]uild[Ll]og.*
+
+# MSBuild Binary and Structured Log
+*.binlog
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+*~
+
+# Environment / Secret / Config
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.json
+!appsettings.example.json
+
+# EF Core
+*.dbmdl
+*.sql
+
+# DotCover
+*.dotCover
+
+# Docker
+docker-compose.override.yml
+*.dockerfile
+
+# Backup / swap
+*.bak
+*.old
+*.swp
+*.swo
